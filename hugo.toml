@@ -11,6 +11,7 @@ theme                  = "introduction"
     fadeInIndex        = false
     dateFormat         = "Jan 2, 2006"
     description        = "Personal website of Thomas Lipovec"   # Max 160 characters, shown in search results
+    customCSS          = ["css/custom.css"]   # Files under assets/
     # email            = ""                # Enables the contact form link in the contact section
 
     [params.home]

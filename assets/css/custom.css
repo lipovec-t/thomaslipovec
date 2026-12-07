@@ -1,0 +1,4 @@
+/* Space between the "local time" sentence and the social icons in the Contact section */
+#contact .social-icons {
+  margin-top: 1.5rem;
+}

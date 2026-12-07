@@ -27,6 +27,10 @@ theme                  = "introduction"
         url       = "https://github.com/lipovec-t"
         icon      = "github"
         icon_pack = "fab"
+    [[params.social]]
+        url       = "https://www.linkedin.com/in/thomas-lipovec-251034276/"
+        icon      = "linkedin-in"
+        icon_pack = "fab"
 
 [taxonomies]
     tag    = "tags"

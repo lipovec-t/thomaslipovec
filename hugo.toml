@@ -1,0 +1,41 @@
+baseURL                = "https://thomaslipovec.com/"   # Must end with "/"
+locale                 = "en-us"
+title                  = "Thomas Lipovec"
+theme                  = "introduction"
+
+[params]
+    themeStyle         = "auto"            # "light", "dark" or "auto"
+    showMenu           = true
+    showRSSButton      = false
+    fadeIn             = true
+    fadeInIndex        = false
+    dateFormat         = "Jan 2, 2006"
+    description        = "Personal website of Thomas Lipovec"   # Max 160 characters, shown in search results
+    # email            = ""                # Enables the contact form link in the contact section
+
+    [params.home]
+        introHeight    = "fullheight"      # "medium", "large" or "fullheight"
+        showLatest     = true
+        showAllPosts   = false
+        localTime      = true
+        timeZone       = "Europe/Vienna"
+        timeFormat     = "en-US"
+
+    # Social icons shown in the intro and contact sections.
+    # Icons: https://fontawesome.com/icons?d=gallery&s=brands&m=free
+    [[params.social]]
+        url       = "https://github.com/lipovec-t"
+        icon      = "github"
+        icon_pack = "fab"
+
+[taxonomies]
+    tag    = "tags"
+    series = "series"
+
+[markup]
+    [markup.goldmark.renderer]
+        unsafe = true
+    [markup.highlight]
+        codeFences  = true
+        guessSyntax = false
+        style       = "solarized-dark"
